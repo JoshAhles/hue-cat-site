@@ -37,3 +37,26 @@ function play(){
 }
 next.onclick=()=>{play();dots.firstChild.focus({preventScroll:true})};
 play();
+
+// A GET, unfurl or store click must never create a request. Fragments are
+// kept out of requests to the static host and are never sent to stores.
+const openGame=document.getElementById('open');
+if(openGame){
+  const note=document.getElementById('note');
+  const update=()=>{
+    const token=location.hash.slice(1);
+    if(!/^[a-zA-Z0-9_-]{24}$/.test(token)){
+      openGame.hidden=true;
+      openGame.removeAttribute('href');
+      note.textContent='This link is incomplete. Ask your friend to send a fresh invitation.';
+      return;
+    }
+    openGame.href=/Android/i.test(navigator.userAgent)
+      ? 'intent://invite/'+token+'#Intent;scheme=com.codebuckyllc.huecat;package=com.codebuckyllc.huecat;end'
+      : 'com.codebuckyllc.huecat://invite/'+token;
+    openGame.hidden=false;
+    note.textContent='Use the latest Hue Cat beta on your phone. After installing, return to this message and tap the link again within an hour.';
+  };
+  update();
+  window.addEventListener('hashchange',update);
+}
