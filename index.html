@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#fff9ef">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Hue Cat · Daily color mixing game</title>
+<meta name="description" content="Mix paint by eye, match one new color each day and compare scores with friends. Coming to iPhone and Android.">
+<meta property="og:image" content="https://joshahles.github.io/hue-cat-site/icon.png">
+<link rel="icon" href="icon.png"><link rel="preload" as="font" href="LilitaOne.ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><script src="game.js" defer></script>
+</head><body>
+<header><img src="hue-cat.png" alt="Hue Cat"><span>Daily color game</span></header>
+<main>
+<section class="copy">
+<h1>Mix by eye.<br>Match by <em>feel.</em></h1>
+<p>Everyone gets the same color each day. Swirl the paint, pick your best spot and see who got closest. Tied? Fewer drops win.</p>
+<div class="stores" id="stores">
+<span id="ios"><small>Coming to the</small>App Store</span>
+<span id="android"><small>Coming to</small>Google Play</span>
+</div>
+</section>
+<section class="demo" aria-label="Quick color challenge">
+<div class="paint"><div class="stroke"></div><div class="stroke highlight"></div></div>
+<h2 id="prompt" aria-live="polite">Which dot matches the circle?</h2>
+<div id="dots"></div><button id="next" hidden>Try another →</button>
+</section>
+</main>
+<footer><span>© Hue Cat</span><span>Daily with friends · Endless on your own</span></footer>
+</body></html>
