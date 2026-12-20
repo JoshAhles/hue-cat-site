@@ -55,7 +55,7 @@ if(openGame){
       ? 'intent://invite/'+token+'#Intent;scheme=com.codebuckyllc.huecat;package=com.codebuckyllc.huecat;end'
       : 'com.codebuckyllc.huecat://invite/'+token;
     openGame.hidden=false;
-    note.textContent='Use the latest Hue Cat beta on your phone. After installing, return to this message and tap the link again within an hour.';
+    note.textContent='Already installed? Open Hue Cat above. Otherwise, return to this message after installing. Invitations expire one hour after creation.';
   };
   update();
   window.addEventListener('hashchange',update);
