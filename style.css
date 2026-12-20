@@ -29,3 +29,5 @@ footer{border-top:1px solid #e6dace;font-size:13px;color:#665b6d}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){#dots button:enabled:hover{transform:translateY(-4px)}a:hover{opacity:.8}}
 @media(max-width:800px){header,footer{padding:19px 0;font-size:12px}main{flex-direction:column;gap:12px;padding:22px 0 40px;justify-content:center}section{width:100%;text-align:center}h1{font-size:clamp(46px,12vw,72px)}p{font-size:16px;margin:16px auto 22px}.stores{justify-content:center}.stores>*{font-size:19px;padding:10px 14px 12px}small{font-size:11px}.paint{max-width:330px;margin:auto}.demo{padding-bottom:52px}h2{margin:16px 0}footer span:last-child{text-align:right}}
 .paint:after{content:"";position:absolute;top:55%;left:49%;width:30px;height:30px;background:var(--color);border:2px solid #fff9ef;box-shadow:0 0 0 1px #241d37aa;border-radius:50%;transform:translate(-50%,-50%)}
+
+footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}footer a{color:inherit;text-underline-offset:.25em;padding:.8rem 0}footer a:hover,footer a:focus-visible{color:#a22a20}
