@@ -1,8 +1,8 @@
 'use strict';
 // Turn on each listing only after a signed-out device can download it.
 const releases = [
-  ['ios', false, 'https://apps.apple.com/app/id6849569650','App Store'],
-  ['android', false, 'https://play.google.com/store/apps/details?id=com.codebuckyllc.huecat','Google Play']
+  ['ios', true, 'https://apps.apple.com/app/id6849569650','App Store'],
+  ['android', true, 'https://play.google.com/store/apps/details?id=com.codebuckyllc.huecat','Google Play']
 ];
 for(const [id,live,url,label] of releases){
   if(!live) continue;
