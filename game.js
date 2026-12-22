@@ -1,16 +1,4 @@
 'use strict';
-// Turn on each listing only after a signed-out device can download it.
-const releases = [
-  ['ios', true, 'https://apps.apple.com/app/id6849569650','App Store'],
-  ['android', true, 'https://play.google.com/store/apps/details?id=com.codebuckyllc.huecat','Google Play']
-];
-for(const [id,live,url,label] of releases){
-  if(!live) continue;
-  const link=document.createElement('a');
-  link.href=url;
-  link.textContent=label+' ↗';
-  document.getElementById(id).replaceWith(link);
-}
 const promptLine=document.getElementById('prompt'),dots=document.getElementById('dots'),next=document.getElementById('next');
 const shades=[['#f17849','#f38d40','#eb6254'],['#228685','#28877b','#248b99'],['#8875cc','#9572cb','#817eda'],['#d88798','#e28d8b','#dc7e9f']];
 let round=0;

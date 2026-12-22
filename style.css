@@ -31,3 +31,12 @@ footer{border-top:1px solid #e6dace;font-size:13px;color:#665b6d}
 .paint:after{content:"";position:absolute;top:55%;left:49%;width:30px;height:30px;background:var(--color);border:2px solid #fff9ef;box-shadow:0 0 0 1px #241d37aa;border-radius:50%;transform:translate(-50%,-50%)}
 
 footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}footer a{color:inherit;text-underline-offset:.25em;padding:.8rem 0}footer a:hover,footer a:focus-visible{color:#a22a20}
+
+/* Official store badges, unaltered. Google's file has a clear margin built in, so it is pulled back to line up with Apple's. */
+.stores .badge{--h:54px;background:none;border-radius:0;padding:0;height:var(--h);line-height:0;opacity:1}
+.stores .badge img{display:block;width:auto;height:var(--h)}
+.stores .play img{height:calc(var(--h)*250/168);margin:calc(var(--h)*-41/168)}
+.stores .badge:focus-visible{outline:3px solid #241d37;outline-offset:4px;border-radius:8px}
+.stores:has(.badge){flex-wrap:wrap;gap:14px}
+.legal{max-width:none;margin:0;padding:0 0 24px;font-size:12px;line-height:1.5;color:#665b6d}
+@media(max-width:800px){.stores .badge{--h:47px}.stores:has(.badge){gap:12px}.legal{text-align:center}}
