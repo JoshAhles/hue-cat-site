@@ -40,3 +40,14 @@ footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}foo
 .stores:has(.badge){flex-wrap:wrap;gap:14px}
 .legal{max-width:none;margin:0;padding:0 0 24px;font-size:12px;line-height:1.5;color:#665b6d}
 @media(max-width:800px){.stores .badge{--h:47px}.stores:has(.badge){gap:12px}.legal{text-align:center}}
+
+/* Friend invitation */
+[hidden]{display:none!important}
+.steps{list-style:none;margin:28px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;margin:0 0 24px}
+.steps b{display:block;font:normal 22px/1.25 Lilita,system-ui;margin-bottom:12px}
+.steps b:before{content:counter(s) ". ";color:#ce4834}
+#note{font-size:15px;margin:0 0 16px}
+#manual p{font-size:14px;margin:0 0 8px}
+#code{font:600 14px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}
+#copy{font-size:15px;padding:10px 14px;min-height:44px;border-radius:14px;background:#eee5da;color:inherit;margin-left:6px}
