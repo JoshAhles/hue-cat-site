@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.codebuckyllc.huecat",
+   "sha256_cert_fingerprints": [
+    "4B:11:2A:57:6D:AA:12:89:99:A5:19:D2:C0:DD:53:48:DA:1A:36:8D:E9:BC:F1:B0:5B:A8:07:DA:55:68:B6:5E"
+   ]
+  }
+ }
+]

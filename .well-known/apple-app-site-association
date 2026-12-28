@@ -1,0 +1,16 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "X6964P4CZ5.com.codebuckyllc.huecat"
+    ],
+    "components": [
+     {
+      "/": "/join/*"
+     }
+    ]
+   }
+  ]
+ }
+}
